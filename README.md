@@ -1,5 +1,7 @@
 # Introduction
 First repository
+
+
 I am **Furqan**.
 
 I am a learning git hub
@@ -8,5 +10,5 @@ I am a learning git hub
 Cybersecurity
 
 ## Goals
--Item Learn git hub
--Item Build projects
+- Learn git hub
+- Build projects
